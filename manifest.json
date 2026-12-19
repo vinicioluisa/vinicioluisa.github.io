@@ -1,0 +1,24 @@
+{
+  "name": "I Viaggi di Vinicio e Luisa",
+  "short_name": "Viaggi V&L",
+  "description": "Diari di viaggio, mappa foto geolocalizzate e Cerca Campeggi di Vinicio e Luisa.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1c3849",
+  "theme_color": "#1c3849",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
